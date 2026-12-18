@@ -147,7 +147,7 @@
 
 ### `.arch-diagram` / `.arch-agent` — responsive карточки архитектуры
 
-Для схем «у тебя на VPS два агента: Jarvis + Richard» и подобных. Desktop 3 колонки, mobile 1fr stack через `@media (max-width: 768px)`. Не использовать ASCII-рамки — они ломаются на мобильном (см. `08-learnings.md`).
+Для схем «у тебя на VPS два агента: ваш главный агент + Richard (доктор)» и подобных. Desktop 3 колонки, mobile 1fr stack через `@media (max-width: 768px)`. Не использовать ASCII-рамки — они ломаются на мобильном (см. `08-learnings.md`).
 
 ## Типографика (минимумы)
 
